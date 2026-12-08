@@ -1,7 +1,6 @@
 # Mutant Detector API
 
-> **Mutant Detector API**
-> Examen Mercadolibre - Backend Developer
+> Challenge técnico de MercadoLibre · Backend Developer
 
 API REST desarrollada en Java con Spring Boot para detectar si un humano es mutante basándose en su secuencia de ADN. El proyecto sigue una arquitectura en capas, cuenta con optimizaciones de rendimiento, persistencia de datos y alta cobertura de pruebas.
 
@@ -66,8 +65,8 @@ La API se encuentra desplegada y accesible públicamente en **Render**.
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone [https://github.com/JoaquinYap/Mutantes.git](https://github.com/JoaquinYap/Mutantes.git)
-    cd Mutantes
+    git clone https://github.com/JoaquinYap/mutant-detector-api.git
+    cd mutant-detector-api
     ```
 
 2.  **Compilar y Ejecutar:**
